@@ -91,6 +91,21 @@ d.
 ![WhatsApp Image 2023-07-31 at 21 13 47](https://github.com/ananthan05/networking-fundamentals/assets/140697378/3b735abf-94de-4777-bbcf-5e17edea5042)
 
 
+7. Wireshark
+
+1
+a. data transferred
+
+![image](https://github.com/ananthan05/networking-fundamentals/assets/140697378/e3effc66-921f-4fb1-a1fc-16f8f3d3ce74)
+
+b. the source and destination IP of that log
+
+![image](https://github.com/ananthan05/networking-fundamentals/assets/140697378/9aa3313f-8fb9-4d08-9519-2f2bea83f254)
+
+c.The Data length (Bytes) and verify the checksum status on destination.
+
+![image](https://github.com/ananthan05/networking-fundamentals/assets/140697378/7122c514-720f-49ea-aea4-9b8f36230914)
+
 
 
 
