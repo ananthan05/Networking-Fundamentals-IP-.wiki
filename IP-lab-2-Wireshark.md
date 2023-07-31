@@ -60,6 +60,27 @@ c. Name:    I-AM-ELB-01-882940732.ap-south-1.elb.amazonaws.com
 
 ![image](https://github.com/ananthan05/networking-fundamentals/assets/140697378/117ee1b2-efb5-40ea-8d90-17f4fb1c4aa4)
 
+5.ARP is used to find the physical hardware address (MAC address) of a device on a local network when you know its IP address.
+And RARP is the reverse of ARP. While ARP is used to find the MAC address when you know the IP address, RARP is used to find the IP address when you know the MAC address.
+
+a.
+
+![image](https://github.com/ananthan05/networking-fundamentals/assets/140697378/c4c6c01f-5eda-4c3e-8612-f3d73a3d98e0)
+
+b.
+
+![image](https://github.com/ananthan05/networking-fundamentals/assets/140697378/60b8bcf9-1583-49e1-a9f8-8f3e6b78a5fc)
+
+c.
+
+![image](https://github.com/ananthan05/networking-fundamentals/assets/140697378/276055e1-13d4-49da-a5da-5e4adc528787)
+
+d.
+
+![image](https://github.com/ananthan05/networking-fundamentals/assets/140697378/3d191855-0f32-4224-9c48-8ae8892a1a1d)
+
+
+
 
 
 
