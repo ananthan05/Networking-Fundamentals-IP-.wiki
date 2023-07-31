@@ -117,6 +117,20 @@ c.
 
 ![image](https://github.com/ananthan05/networking-fundamentals/assets/140697378/9087f70f-da15-4fc6-9a5c-288e39a71c26)
 
+3
+a.LIMBO
+
+![image](https://github.com/ananthan05/networking-fundamentals/assets/140697378/2792441a-b3f3-4c2b-9d6f-1caeeaa4fe15)
+
+b.call id
+
+![image](https://github.com/ananthan05/networking-fundamentals/assets/140697378/2e6f805e-d68b-4517-b34c-619a330bb7f0)
+
+4
+a.
+
+
+
 
 
 
