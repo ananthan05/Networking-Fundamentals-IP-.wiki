@@ -134,6 +134,7 @@ Bluetooth devices communications
 
 a.
 
+![image](https://github.com/ananthan05/networking-fundamentals/assets/140697378/ee58d6d3-5b34-4164-a731-986fc9db4c64)
 
 
 
