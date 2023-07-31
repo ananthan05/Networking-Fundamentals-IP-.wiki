@@ -106,7 +106,16 @@ c.The Data length (Bytes) and verify the checksum status on destination.
 
 ![image](https://github.com/ananthan05/networking-fundamentals/assets/140697378/7122c514-720f-49ea-aea4-9b8f36230914)
 
+2
+a. 1.jpeg
 
+b.
+
+![image](https://github.com/ananthan05/networking-fundamentals/assets/140697378/9263742c-cfca-4a5e-ba1b-b14589792960)
+
+c.
+
+![image](https://github.com/ananthan05/networking-fundamentals/assets/140697378/9087f70f-da15-4fc6-9a5c-288e39a71c26)
 
 
 
