@@ -127,6 +127,11 @@ b.call id
 ![image](https://github.com/ananthan05/networking-fundamentals/assets/140697378/2e6f805e-d68b-4517-b34c-619a330bb7f0)
 
 4
+
+Bluetooth devices communications
+
+![image](https://github.com/ananthan05/networking-fundamentals/assets/140697378/d4c6fcee-65df-4b98-80d6-012be49d6521)
+
 a.
 
 
