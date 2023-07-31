@@ -46,6 +46,16 @@ b. Information about ethernet statistics
 ![image](https://github.com/ananthan05/networking-fundamentals/assets/140697378/1662ed3e-0fd2-4d70-b7fb-1bf8a2c913fa)
 
 
+4.The purpose of NSLOOKUP (Name Server Lookup) is to help you find information about a domain or IP address on the internet. It is a command-line tool or utility used to query DNS (Domain Name System) servers to translate domain names into IP addresses or vice versa.
+
+a. The internet address is 192.168.93.131
+
+![image](https://github.com/ananthan05/networking-fundamentals/assets/140697378/6b27b460-b135-481f-b80e-e9d94c3d51b2)
+
+b.
+
+
+
 
 
 
