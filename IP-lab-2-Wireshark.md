@@ -80,6 +80,15 @@ d.
 ![image](https://github.com/ananthan05/networking-fundamentals/assets/140697378/3d191855-0f32-4224-9c48-8ae8892a1a1d)
 
 
+6.
+
+ a.
+
+![WhatsApp Image 2023-07-31 at 21 13 47](https://github.com/ananthan05/networking-fundamentals/assets/140697378/8ae828a3-2eb0-4be9-9a1a-acbb0fbcc994)
+
+ b.
+
+![WhatsApp Image 2023-07-31 at 21 13 47](https://github.com/ananthan05/networking-fundamentals/assets/140697378/3b735abf-94de-4777-bbcf-5e17edea5042)
 
 
 
