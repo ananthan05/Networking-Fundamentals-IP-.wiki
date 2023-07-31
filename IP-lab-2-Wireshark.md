@@ -8,3 +8,9 @@ b.sending  8 packets to check the output over google.com
 
 ![image](https://github.com/ananthan05/networking-fundamentals/assets/140697378/338c08f9-129d-4673-99ae-fb41031bb227)
 
+c. When you ping the localhost we are sending ping packets to our own computer, and it responds back to itself. It's a basic step is to troubleshoot the network-related issues and understanding whether the problem lies within your local system or external network connectivity.
+
+![image](https://github.com/ananthan05/networking-fundamentals/assets/140697378/1dc4c0bb-416c-4586-9396-bc283523b32f)
+
+
+
