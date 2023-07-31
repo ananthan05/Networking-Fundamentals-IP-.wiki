@@ -23,9 +23,14 @@ b. tracert -d google.com
 
 1. How many hops is your machine away from google.com?
 
-10 hopes
+  10 hopes
 
-2.
+2. NO output is not same as the first time hopes increased
+
+![image](https://github.com/ananthan05/networking-fundamentals/assets/140697378/35139f0e-2023-49a8-aca9-b33390b1e20b)
+
+![image](https://github.com/ananthan05/networking-fundamentals/assets/140697378/bcd5165c-64d1-4099-92a2-5e2e260a592b)
+
 
 
 
