@@ -137,6 +137,9 @@ a.
 ![image](https://github.com/ananthan05/networking-fundamentals/assets/140697378/ee58d6d3-5b34-4164-a731-986fc9db4c64)
 
 
+b.
+
+![image](https://github.com/ananthan05/networking-fundamentals/assets/140697378/2cdd4826-d22e-4f17-bfa1-636ac76f722a)
 
 
 
