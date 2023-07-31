@@ -25,11 +25,26 @@ b. tracert -d google.com
 
   10 hopes
 
-2. NO output is not same as the first time hopes increased
+2. NO,  output is not same as the first time hopes increased
 
 ![image](https://github.com/ananthan05/networking-fundamentals/assets/140697378/35139f0e-2023-49a8-aca9-b33390b1e20b)
 
 ![image](https://github.com/ananthan05/networking-fundamentals/assets/140697378/bcd5165c-64d1-4099-92a2-5e2e260a592b)
+
+3.
+a. Information about the routing table
+
+![image](https://github.com/ananthan05/networking-fundamentals/assets/140697378/6a3ed1ef-3404-458a-8c8f-0088bb5b2555)
+![image](https://github.com/ananthan05/networking-fundamentals/assets/140697378/87ef149b-0578-4d68-9bb6-091da2ea0b38)
+
+b. Information about ethernet statistics
+
+![image](https://github.com/ananthan05/networking-fundamentals/assets/140697378/fc2e6e57-bb1c-4667-90c6-e65d9c650c69)
+![image](https://github.com/ananthan05/networking-fundamentals/assets/140697378/9e3e884a-6a04-4bba-8519-0153c5d2a3c3)
+![image](https://github.com/ananthan05/networking-fundamentals/assets/140697378/7f4c05f6-2c5f-4fb4-bbf0-a3ceb785c9cb)
+![image](https://github.com/ananthan05/networking-fundamentals/assets/140697378/205cc5e4-5a96-4b35-99f2-0fb2adeb30ef)
+![image](https://github.com/ananthan05/networking-fundamentals/assets/140697378/1662ed3e-0fd2-4d70-b7fb-1bf8a2c913fa)
+
 
 
 
