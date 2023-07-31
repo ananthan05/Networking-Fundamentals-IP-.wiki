@@ -52,7 +52,10 @@ a. The internet address is 192.168.93.131
 
 ![image](https://github.com/ananthan05/networking-fundamentals/assets/140697378/6b27b460-b135-481f-b80e-e9d94c3d51b2)
 
-b.
+b.The mail exchanger for the domain google.com is smtp.google.com
+
+![image](https://github.com/ananthan05/networking-fundamentals/assets/140697378/b7562b3e-89e5-4758-a1d5-39bd902f3cc4)
+
 
 
 
