@@ -56,6 +56,10 @@ b.The mail exchanger for the domain google.com is smtp.google.com
 
 ![image](https://github.com/ananthan05/networking-fundamentals/assets/140697378/b7562b3e-89e5-4758-a1d5-39bd902f3cc4)
 
+c. Name:    I-AM-ELB-01-882940732.ap-south-1.elb.amazonaws.com
+
+![image](https://github.com/ananthan05/networking-fundamentals/assets/140697378/117ee1b2-efb5-40ea-8d90-17f4fb1c4aa4)
+
 
 
 
