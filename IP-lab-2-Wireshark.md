@@ -12,9 +12,22 @@ c. When you ping the localhost we are sending ping packets to our own computer, 
 
 ![image](https://github.com/ananthan05/networking-fundamentals/assets/140697378/1dc4c0bb-416c-4586-9396-bc283523b32f)
 
-2. Tracert over google.com
+2.
+a. Tracert over google.com
 
 ![image](https://github.com/ananthan05/networking-fundamentals/assets/140697378/a5beee06-1210-4c30-a221-844e4aefa3a3)
+
+b. tracert -d google.com
+
+![image](https://github.com/ananthan05/networking-fundamentals/assets/140697378/878b9957-1ae0-4703-a586-8dee1f2f5502)
+
+1. How many hops is your machine away from google.com?
+
+10 hopes
+
+2.
+
+
 
 
 
