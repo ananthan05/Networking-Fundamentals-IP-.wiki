@@ -143,7 +143,8 @@ b.
 
 c.
 
-![image](https://github.com/ananthan05/networking-fundamentals/assets/140697378/192c084d-bf34-4b6e-9b44-4dc16e8adf54)
+![image](https://github.com/ananthan05/networking-fundamentals/assets/140697378/248bc486-27c9-4857-a86f-c8b2fab78ae7)
+
 
 
 
