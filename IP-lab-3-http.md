@@ -1,6 +1,6 @@
  Capturing HTTP packets
 
-![image](https://github.com/ananthan05/networking-fundamentals/assets/140697378/6b86f512-5b0a-4521-a779-667d156f1840)
+![image](https://github.com/ananthan05/networking-fundamentals/assets/140697378/cb17f1fb-3c63-4ca5-82ca-4efdc2014137)
 
 1. browser is  running in HTTP version 1.1 
 
@@ -11,7 +11,7 @@
 ![image](https://github.com/ananthan05/networking-fundamentals/assets/140697378/77a11abc-ac32-4da7-9a12-070f35f8867d)
 
 
-ip config
+3 .ip config
 
 ![image](https://github.com/ananthan05/networking-fundamentals/assets/140697378/ff571f55-1530-488d-b06c-f0da67172475)
 
@@ -19,13 +19,16 @@ gaia.cs.umass.edu
 
 ![image](https://github.com/ananthan05/networking-fundamentals/assets/140697378/cebd2ed7-48c7-4c16-8cf3-914d48bac7c8)
 
-3. status code 
+4. status code 
+200
 
-![image](https://github.com/ananthan05/networking-fundamentals/assets/140697378/f7eda0c8-2783-471d-b08b-dc1de2f4cf43)
+![image](https://github.com/ananthan05/networking-fundamentals/assets/140697378/5f6de908-d7a4-4066-ac60-6a2c14882031)
 
-4.file was not modified
 
-![image](https://github.com/ananthan05/networking-fundamentals/assets/140697378/813314d4-7fbd-4836-84a5-12b6c38ff740)
+5 . last  modified
+
+![image](https://github.com/ananthan05/networking-fundamentals/assets/140697378/4856c57f-f933-4fbb-b8af-391232b1eb43)
+
 
 
 
