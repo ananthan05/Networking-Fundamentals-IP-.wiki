@@ -29,6 +29,11 @@ gaia.cs.umass.edu
 
 ![image](https://github.com/ananthan05/networking-fundamentals/assets/140697378/4856c57f-f933-4fbb-b8af-391232b1eb43)
 
+6. Content length: 128
+
+![image](https://github.com/ananthan05/networking-fundamentals/assets/140697378/b36365af-aa1e-44d0-90bd-9a47d8a406c5)
+
+
 
 
 
