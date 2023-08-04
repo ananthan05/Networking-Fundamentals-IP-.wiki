@@ -19,6 +19,16 @@ gaia.cs.umass.edu
 
 ![image](https://github.com/ananthan05/networking-fundamentals/assets/140697378/cebd2ed7-48c7-4c16-8cf3-914d48bac7c8)
 
+3. status code 
+
+![image](https://github.com/ananthan05/networking-fundamentals/assets/140697378/f7eda0c8-2783-471d-b08b-dc1de2f4cf43)
+
+4.file was not modified
+
+![image](https://github.com/ananthan05/networking-fundamentals/assets/140697378/813314d4-7fbd-4836-84a5-12b6c38ff740)
+
+
+
 
 
 
