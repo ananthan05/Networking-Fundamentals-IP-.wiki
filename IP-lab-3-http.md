@@ -53,6 +53,11 @@ gaia.cs.umass.edu
 
 ![image](https://github.com/ananthan05/networking-fundamentals/assets/140697378/3f45e018-34ac-42e2-b283-a3a11abe37c0)
 
+12. 1 HTTP GET request messag and Packet number 49 contained the GET message for the Bill of Rights.
+
+![image](https://github.com/ananthan05/networking-fundamentals/assets/140697378/f1051c05-79aa-43f0-a90a-cd22a51dc9db)
+
+
 
 
 
