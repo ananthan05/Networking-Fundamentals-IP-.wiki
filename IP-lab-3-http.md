@@ -74,6 +74,10 @@ Packet 58 contained the status code
 
 ![image](https://github.com/ananthan05/networking-fundamentals/assets/140697378/27d6ae95-d93c-4e11-a86b-4c1153b8e7dd)
 
+17.
+![image](https://github.com/ananthan05/networking-fundamentals/assets/140697378/fb5f0249-7bbd-455f-a0c7-74d3a54ffbd2)
+
+
 
 
 
