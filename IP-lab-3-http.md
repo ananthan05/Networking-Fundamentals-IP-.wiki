@@ -62,11 +62,9 @@ Packet 58 contained the status code
 
 ![image](https://github.com/ananthan05/networking-fundamentals/assets/140697378/c99d9eb7-0108-4399-80af-10ae7c39310c)
 
-14.
+14. The status code from this packet was a 200, and the phrase was an OK.
 
-
-
-
+![image](https://github.com/ananthan05/networking-fundamentals/assets/140697378/22a890d5-f77b-4b66-8522-6a100cf931a4)
 
 
 
