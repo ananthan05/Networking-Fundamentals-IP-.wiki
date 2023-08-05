@@ -57,6 +57,13 @@ gaia.cs.umass.edu
 
 ![image](https://github.com/ananthan05/networking-fundamentals/assets/140697378/f1051c05-79aa-43f0-a90a-cd22a51dc9db)
 
+13.
+Packet 58 contained the status code
+
+![image](https://github.com/ananthan05/networking-fundamentals/assets/140697378/c99d9eb7-0108-4399-80af-10ae7c39310c)
+
+14.
+
 
 
 
