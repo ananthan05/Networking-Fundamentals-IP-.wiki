@@ -47,7 +47,7 @@ gaia.cs.umass.edu
 
 ![image](https://github.com/ananthan05/networking-fundamentals/assets/140697378/2e05c3d1-4e34-4d31-a580-f23fc3b062dd)
 
-11. Status code is 404 not found and the server explicitly return the file’s contents in line text data.
+11. Status code is 404 not found and No the server did not  explicitly return the file’s contents in line text data.
 
 ![image](https://github.com/ananthan05/networking-fundamentals/assets/140697378/77d27b26-8899-48fb-948a-5bf89fedb676)
 
