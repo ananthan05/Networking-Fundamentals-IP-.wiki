@@ -35,7 +35,9 @@ gaia.cs.umass.edu
 
 7.no
 
+8.yes i have
 
+![image](https://github.com/ananthan05/networking-fundamentals/assets/140697378/9828e11f-22e9-4fe4-9388-09567c00916c)
 
 
 
