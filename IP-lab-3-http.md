@@ -66,6 +66,11 @@ Packet 58 contained the status code
 
 ![image](https://github.com/ananthan05/networking-fundamentals/assets/140697378/22a890d5-f77b-4b66-8522-6a100cf931a4)
 
+15. 4 data-containing TCP segments
+
+![image](https://github.com/ananthan05/networking-fundamentals/assets/140697378/0aa8db1e-866b-4584-a392-283347191dad)
+
+
 
 
 
