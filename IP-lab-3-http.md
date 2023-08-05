@@ -39,6 +39,11 @@ gaia.cs.umass.edu
 
 ![image](https://github.com/ananthan05/networking-fundamentals/assets/140697378/9828e11f-22e9-4fe4-9388-09567c00916c)
 
+9. Yes, the server explicity returned the contents of the file
+
+![image](https://github.com/ananthan05/networking-fundamentals/assets/140697378/0908f117-a0ba-4b01-ae46-428d4dbd58a4)
+
+10.
 
 
 
