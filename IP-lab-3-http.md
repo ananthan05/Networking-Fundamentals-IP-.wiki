@@ -43,7 +43,16 @@ gaia.cs.umass.edu
 
 ![image](https://github.com/ananthan05/networking-fundamentals/assets/140697378/0908f117-a0ba-4b01-ae46-428d4dbd58a4)
 
-10.
+10. NO “IF-MODIFIED-SINCE" shown in second http get 
+
+![image](https://github.com/ananthan05/networking-fundamentals/assets/140697378/2e05c3d1-4e34-4d31-a580-f23fc3b062dd)
+
+11. Status code is 404 not found and the server explicitly return the file’s contents in line text data.
+
+![image](https://github.com/ananthan05/networking-fundamentals/assets/140697378/77d27b26-8899-48fb-948a-5bf89fedb676)
+
+![image](https://github.com/ananthan05/networking-fundamentals/assets/140697378/3f45e018-34ac-42e2-b283-a3a11abe37c0)
+
 
 
 
