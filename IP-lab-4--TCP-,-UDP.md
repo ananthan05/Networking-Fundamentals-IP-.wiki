@@ -63,6 +63,10 @@ k. The UDP header has a fixed length of 8 bytes. Each of these 4 header fields i
 
 ![image](https://github.com/ananthan05/networking-fundamentals/assets/140697378/73bebfc4-c515-4779-8bb2-dad778439293)
 
+l. The length field specifies the number of bytes in the UDP segment (header plus data).
+
+![image](https://github.com/ananthan05/networking-fundamentals/assets/140697378/3cab78db-8293-48fe-aec6-6d7370c2b7bb)
+
 
 
 
