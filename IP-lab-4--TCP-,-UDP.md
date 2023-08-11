@@ -1,0 +1,6 @@
+1 . IP address is 192.168.1.102
+    TPC port number is 1161
+
+![image](https://github.com/ananthan05/networking-fundamentals/assets/140697378/abc30748-bfc5-4d04-9896-42bb3cfb80ea)
+
+![image](https://github.com/ananthan05/networking-fundamentals/assets/140697378/51dc4c99-f9d8-465d-8994-699db37fb902)
