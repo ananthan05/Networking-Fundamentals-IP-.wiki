@@ -1,19 +1,23 @@
-1 . IP address is 192.168.1.102
+1 
+
+a. IP address is 192.168.1.102
     TPC port number is 1161
 
 ![image](https://github.com/ananthan05/networking-fundamentals/assets/140697378/abc30748-bfc5-4d04-9896-42bb3cfb80ea)
 
 ![image](https://github.com/ananthan05/networking-fundamentals/assets/140697378/51dc4c99-f9d8-465d-8994-699db37fb902)
 
-2. Port number is 80.
+b. Port number is 80.
  IP address is 192.168.1.102
 
 ![image](https://github.com/ananthan05/networking-fundamentals/assets/140697378/e74eb588-7b72-4454-ad84-a9b4b5aff143)
 
-3. TCP SYN segment is 0
+c. TCP SYN segment is 0
   he segment as a SYN segmen in flag is set to 1
 
 ![image](https://github.com/ananthan05/networking-fundamentals/assets/140697378/ef5a01e8-b16f-4c03-94dd-59dfc2bf3b3f)
 
 ![image](https://github.com/ananthan05/networking-fundamentals/assets/140697378/c7561423-02ff-400d-957f-b5a6dafefd6c)
+
+d.
 
