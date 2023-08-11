@@ -59,6 +59,11 @@ j.  1. source port; 2. destination port; 3. length; 4. checksum
 
 ![image](https://github.com/ananthan05/networking-fundamentals/assets/140697378/34d11adf-5f25-4ac0-bdf9-cbf9af420fb1)
 
+k. The UDP header has a fixed length of 8 bytes. Each of these 4 header fields is 2 bytes long
+
+![image](https://github.com/ananthan05/networking-fundamentals/assets/140697378/73bebfc4-c515-4779-8bb2-dad778439293)
+
+
 
 
 
