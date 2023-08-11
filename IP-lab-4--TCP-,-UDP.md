@@ -20,4 +20,10 @@ c. TCP SYN segment is 0
 ![image](https://github.com/ananthan05/networking-fundamentals/assets/140697378/c7561423-02ff-400d-957f-b5a6dafefd6c)
 
 d.
+TCP SYN segment is 0
+The acknowledgement field in the SYNACK segment is 1.
+
+![image](https://github.com/ananthan05/networking-fundamentals/assets/140697378/bdd101ff-ad0e-4e23-b449-14d2211a8cde)
+
+![image](https://github.com/ananthan05/networking-fundamentals/assets/140697378/8e7c6b0d-b692-4702-b66d-d14c434f1dd0)
 
