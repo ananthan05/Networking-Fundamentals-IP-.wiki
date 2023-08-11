@@ -1,4 +1,4 @@
-1 
+1 TCP
 
 a. IP address is 192.168.1.102,
     TPC port number is 1161
@@ -52,6 +52,13 @@ i.
 [Throughput= Time Duration/Total Bytes Transferred]
 ​
 ![image](https://github.com/ananthan05/networking-fundamentals/assets/140697378/d72cf63a-e414-4e20-be3e-49e8dbcf2e91)
+
+2. UDP
+
+j.  1. source port; 2. destination port; 3. length; 4. checksum
+
+![image](https://github.com/ananthan05/networking-fundamentals/assets/140697378/34d11adf-5f25-4ac0-bdf9-cbf9af420fb1)
+
 
 
 
