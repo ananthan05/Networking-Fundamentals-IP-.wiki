@@ -4,3 +4,10 @@
 ![image](https://github.com/ananthan05/networking-fundamentals/assets/140697378/abc30748-bfc5-4d04-9896-42bb3cfb80ea)
 
 ![image](https://github.com/ananthan05/networking-fundamentals/assets/140697378/51dc4c99-f9d8-465d-8994-699db37fb902)
+
+2. Port number is 80.
+ IP address is 192.168.1.102
+
+![image](https://github.com/ananthan05/networking-fundamentals/assets/140697378/e74eb588-7b72-4454-ad84-a9b4b5aff143)
+
+3.
