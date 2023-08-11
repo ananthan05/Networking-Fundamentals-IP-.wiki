@@ -10,4 +10,10 @@
 
 ![image](https://github.com/ananthan05/networking-fundamentals/assets/140697378/e74eb588-7b72-4454-ad84-a9b4b5aff143)
 
-3.
+3. TCP SYN segment is 0
+  he segment as a SYN segmen in flag is set to 1
+
+![image](https://github.com/ananthan05/networking-fundamentals/assets/140697378/ef5a01e8-b16f-4c03-94dd-59dfc2bf3b3f)
+
+![image](https://github.com/ananthan05/networking-fundamentals/assets/140697378/c7561423-02ff-400d-957f-b5a6dafefd6c)
+
