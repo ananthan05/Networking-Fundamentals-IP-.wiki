@@ -71,7 +71,16 @@ m. The ip protocol number for UDP is 11 in hex and 17 in decimal value.
 
 ![image](https://github.com/ananthan05/networking-fundamentals/assets/140697378/98621ac5-674a-4057-a254-f0e1d1290a4a)
 
-n.
+n. The source port of the UDP packet sent by the host is the same as the destination port of the
+reply packet, and conversely the destination port of the UDP packet sent by the host is the same
+as the source port of the reply packet. 
+
+![image](https://github.com/ananthan05/networking-fundamentals/assets/140697378/58b31f47-db1f-457d-a515-b9865fce5312)
+
+![image](https://github.com/ananthan05/networking-fundamentals/assets/140697378/54a54b3e-0f1c-4d91-9dff-1b67d38a93c1)
+
+
+
 
 
 
