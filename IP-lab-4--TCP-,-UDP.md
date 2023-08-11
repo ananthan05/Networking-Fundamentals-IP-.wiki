@@ -35,6 +35,12 @@ f. Round Trip Time Graph
 
 ![image](https://github.com/ananthan05/networking-fundamentals/assets/140697378/6f4fb2e9-3c35-43d5-9d15-97ea7e410ee6)
 
+g. 
+ First six packet with post along with length
+
+![image](https://github.com/ananthan05/networking-fundamentals/assets/140697378/8c263637-8c4c-42fc-838c-3b5aa93d8e97)
+
+
 
 
 
