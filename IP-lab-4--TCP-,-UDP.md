@@ -48,6 +48,12 @@ there no packet retransmission.
 
 ![image](https://github.com/ananthan05/networking-fundamentals/assets/140697378/8266f1f7-6d9a-40c6-a15f-54d6dfff481e)
 
+i.
+[Throughput= Time Duration/Total Bytes Transferred]
+​
+![image](https://github.com/ananthan05/networking-fundamentals/assets/140697378/d72cf63a-e414-4e20-be3e-49e8dbcf2e91)
+
+
 
 
 
