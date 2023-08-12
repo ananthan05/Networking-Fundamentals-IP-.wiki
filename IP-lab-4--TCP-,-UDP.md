@@ -53,7 +53,7 @@ there no packet retransmission.
 i.
 [Throughput= Time Duration/Total Bytes Transferred]
 ​
-![image](https://github.com/ananthan05/networking-fundamentals/assets/140697378/d72cf63a-e414-4e20-be3e-49e8dbcf2e91)
+![image](https://github.com/ananthan05/networking-fundamentals/assets/140697378/649e1947-7266-4aa3-81ef-61576b66c4cf)
 
 2. UDP
 
