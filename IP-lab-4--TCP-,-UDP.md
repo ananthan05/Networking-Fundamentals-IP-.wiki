@@ -40,6 +40,8 @@ g.
 
 ![image](https://github.com/ananthan05/networking-fundamentals/assets/140697378/8c263637-8c4c-42fc-838c-3b5aa93d8e97)
 
+![image](https://github.com/ananthan05/networking-fundamentals/assets/140697378/e58e4188-5502-4515-9749-5a833180c79f)
+
 h. NO retransmitted segments,
 For checking the retransmission status we check the iRTT Feild since they there is no change in the iRTT feild of any packet so we can say that 
 there no packet retransmission.
