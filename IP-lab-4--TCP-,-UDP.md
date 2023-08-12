@@ -33,7 +33,7 @@ e. The segment No.4 contains the HTTP POST command, the sequence number of this 
 
 f. Round Trip Time Graph
 
-![image](https://github.com/ananthan05/networking-fundamentals/assets/140697378/6f4fb2e9-3c35-43d5-9d15-97ea7e410ee6)
+![image](https://github.com/ananthan05/networking-fundamentals/assets/140697378/a6d143e7-f1ea-4824-9feb-e470ea07a347)
 
 g. 
  First six packet with post along with length
