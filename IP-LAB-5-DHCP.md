@@ -74,4 +74,12 @@ g. 192.168.178.36
 h.
 
 ![image](https://github.com/ananthan05/networking-fundamentals/assets/140697378/f4714355-1a27-4f99-80f6-559e8d4c19a7)
+ 
+The DHCP message with “DHCP Message Type = DHCP Offer” contained the oddered IP
+
+i. Since the IP is 0.0.0.0 it is telling us that there is no relay agent
+
+![image](https://github.com/ananthan05/networking-fundamentals/assets/140697378/4a3831cf-d965-4c07-9f58-793b3900e02c)
+
+
 
