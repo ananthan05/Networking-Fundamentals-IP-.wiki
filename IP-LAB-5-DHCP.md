@@ -61,4 +61,10 @@ e.The Transaction-ID in each of the first four (Discover/Offer/Request/ACK) DHCP
 Transaction ID, a random number chosen by the client, used by the client and server to associate messages and responses between a client and a server.
 
 f.
+Discover Src – 0.0.0.0, Dst – 255.255.255.255
 
+Offer Src – 192.168.1.1, Dst – 255.255.255.255
+
+Request Src – 0.0.0.0, Dst – 55.255.255.255
+
+ACK DHCP – 192.168.1.1, Dst – 255.255.255.255
