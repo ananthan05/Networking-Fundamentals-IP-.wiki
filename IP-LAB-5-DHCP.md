@@ -81,7 +81,8 @@ i. Since the IP is 0.0.0.0 it is telling us that there is no relay agent
 
 ![image](https://github.com/ananthan05/networking-fundamentals/assets/140697378/4a3831cf-d965-4c07-9f58-793b3900e02c)
 
-h.The router line indicates to the client what its default gateway should be. The subnet mask line tells the client which subnet mask it should use.
+j.The router line indicates to the client what its default gateway should be. The subnet mask line tells the client which subnet mask it should use.
 
+k. The client accepts the IP address given in the oﬀer message within the request message. After being oﬀered the IP address 192.168.1.101 in the oﬀer message, my client sent back a message further requesting that speciﬁc IP address.
 
 
