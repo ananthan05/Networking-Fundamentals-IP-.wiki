@@ -71,3 +71,7 @@ ACK DHCP – 192.168.1.1, Dst – 255.255.255.255
 
 g. 192.168.178.36
 
+h.
+
+![image](https://github.com/ananthan05/networking-fundamentals/assets/140697378/f4714355-1a27-4f99-80f6-559e8d4c19a7)
+
