@@ -49,3 +49,16 @@ d.
  request
 
 ![image](https://github.com/ananthan05/networking-fundamentals/assets/140697378/3fc7e3fa-1595-40db-8e6f-98a2358f6980)
+
+e.The Transaction-ID in each of the first four (Discover/Offer/Request/ACK) DHCP messages are
+
+![image](https://github.com/ananthan05/networking-fundamentals/assets/140697378/f42f3de7-1761-4395-a0ef-c7eefde2c842)
+
+ The values of the Transaction-ID in the second set (Request/ACK) set of DHCP messages  are 
+
+![image](https://github.com/ananthan05/networking-fundamentals/assets/140697378/09d94f4c-94a4-4204-8f27-962d50683773)
+
+Transaction ID, a random number chosen by the client, used by the client and server to associate messages and responses between a client and a server.
+
+f.
+
