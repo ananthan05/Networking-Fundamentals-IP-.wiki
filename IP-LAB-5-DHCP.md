@@ -85,4 +85,9 @@ j.The router line indicates to the client what its default gateway should be. Th
 
 k. The client accepts the IP address given in the oﬀer message within the request message. After being oﬀered the IP address 192.168.1.101 in the oﬀer message, my client sent back a message further requesting that speciﬁc IP address.
 
+l.The purpose of lease time is to tell the client how long they can use the speciﬁc IP address assigned by the server before they will have to be assigned a new one."!The lease time in my experiment is 86400 seconds or 1 day
+
+![image](https://github.com/ananthan05/networking-fundamentals/assets/140697378/08ab51b2-8249-4068-a3f1-51d1e39656ad)
+
+
 
