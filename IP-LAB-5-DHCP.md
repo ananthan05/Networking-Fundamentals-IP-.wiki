@@ -89,5 +89,6 @@ l.The purpose of lease time is to tell the client how long they can use the spec
 
 ![image](https://github.com/ananthan05/networking-fundamentals/assets/140697378/08ab51b2-8249-4068-a3f1-51d1e39656ad)
 
+m. The purpose of the release message is to release the IP address back to the server."!There is no veriﬁcation that the release message has been received by the server."!If the message is lost, the client releases the IP address, but the server will not reassign that address until the clients lease on the address expires.
 
 
