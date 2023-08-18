@@ -25,3 +25,13 @@ g.Stoped Wireshark packet capture
 
 ![image](https://github.com/ananthan05/networking-fundamentals/assets/140697378/8b8652c2-10fa-42b9-a455-86061ef756f4)
 
+2. 
+
+a.
+
+![image](https://github.com/ananthan05/networking-fundamentals/assets/140697378/63b62836-222a-47db-ade1-7749a299462a)
+
+b.
+
+
+
