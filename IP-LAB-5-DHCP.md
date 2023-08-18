@@ -91,4 +91,10 @@ l.The purpose of lease time is to tell the client how long they can use the spec
 
 m. The purpose of the release message is to release the IP address back to the server."!There is no veriﬁcation that the release message has been received by the server."!If the message is lost, the client releases the IP address, but the server will not reassign that address until the clients lease on the address expires.
 
+n.
+
+![image](https://github.com/ananthan05/networking-fundamentals/assets/140697378/b8b39108-1090-46d0-adae-2ec10e5203e6)
+
+Yes, the DHCP server will issue ARP requests. Before offering an IP address to a client, the DHCP server issues an ARP request to ensure that the offered IP address is not taken by another workstation.
+
 
