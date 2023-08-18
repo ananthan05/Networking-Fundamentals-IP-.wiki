@@ -10,3 +10,18 @@ c.
 
 ![image](https://github.com/ananthan05/networking-fundamentals/assets/140697378/86533ea9-5daf-4d7d-afbb-f8fd00d45ab2)
 
+d.
+![image](https://github.com/ananthan05/networking-fundamentals/assets/140697378/88d58c40-b88c-43fe-8986-667c4371bc93)
+
+e.
+
+![image](https://github.com/ananthan05/networking-fundamentals/assets/140697378/bb080f47-b0de-40d2-b5f5-65322d2107a6)
+
+f.
+
+![image](https://github.com/ananthan05/networking-fundamentals/assets/140697378/c80015c7-f088-4c10-91b7-221b0e1df5c0)
+
+g.Stoped Wireshark packet capture
+
+![image](https://github.com/ananthan05/networking-fundamentals/assets/140697378/8b8652c2-10fa-42b9-a455-86061ef756f4)
+
