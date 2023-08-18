@@ -40,3 +40,12 @@ c.
 ![image](https://github.com/ananthan05/networking-fundamentals/assets/140697378/07c9640b-810a-4b6f-ad6a-389efd339d46)
 
 
+d. 
+
+ dicover
+
+![image](https://github.com/ananthan05/networking-fundamentals/assets/140697378/6a442de7-831c-4f22-b610-e00c8da6645c)
+
+ request
+
+![image](https://github.com/ananthan05/networking-fundamentals/assets/140697378/3fc7e3fa-1595-40db-8e6f-98a2358f6980)
