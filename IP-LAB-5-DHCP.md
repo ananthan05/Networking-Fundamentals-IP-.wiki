@@ -37,5 +37,6 @@ b.
 
 c.
 
+![image](https://github.com/ananthan05/networking-fundamentals/assets/140697378/07c9640b-810a-4b6f-ad6a-389efd339d46)
 
 
