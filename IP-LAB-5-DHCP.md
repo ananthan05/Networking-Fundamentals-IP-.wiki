@@ -33,5 +33,9 @@ a.
 
 b.
 
+![image](https://github.com/ananthan05/networking-fundamentals/assets/140697378/5f620b9f-5965-4853-aac1-df1bf4943065)
+
+c.
+
 
 
