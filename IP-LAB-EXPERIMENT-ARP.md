@@ -13,4 +13,11 @@ c.
 
 ![image](https://github.com/ananthan05/networking-fundamentals/assets/140697378/cc19d9c7-74da-4dcb-8acf-fd067a97024c)
 
-the hexadecimal value for the frame type field is Type: IP (0x0800).
+the hexadecimal value for the frame type field is Type: IP (0x0800). its correspomds to ipv4
+
+2.
+a.
+
+![image](https://github.com/ananthan05/networking-fundamentals/assets/140697378/3dd5b76c-eafc-4fc2-99b6-a9ff22ca6896)
+
+The value of ethernet source address in reply packet is 00:d0:59;a9:ed:68
