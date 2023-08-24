@@ -68,7 +68,12 @@ f.
 
 4.
 
-a
+a.
+![image](https://github.com/ananthan05/networking-fundamentals/assets/140697378/a2d5b547-96c3-4449-bf1f-ea6ece6eae00)
+
+It begins at 20-21 st field
+
+b
 
 
 
