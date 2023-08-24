@@ -18,14 +18,20 @@ the hexadecimal value for the frame type field is Type: IP (0x0800). its corresp
 2.
 a.
 
-![image](https://github.com/ananthan05/networking-fundamentals/assets/140697378/3dd5b76c-eafc-4fc2-99b6-a9ff22ca6896)
+![image](https://github.com/ananthan05/networking-fundamentals/assets/140697378/568a058d-a421-498d-bc70-b0139d3bd897)
 
-The value of ethernet source address in reply packet is 00:d0:59;a9:ed:68
+
+The value of ethernet source address in reply packet is 00:06:25:da:af:73
 
 b.
 
-![image](https://github.com/ananthan05/networking-fundamentals/assets/140697378/8e6ee4c9-8a73-4bdf-8638-d6e9b31735f6)
+![image](https://github.com/ananthan05/networking-fundamentals/assets/140697378/734441a1-818d-4d10-b37e-4d9448943a2a)
 
-The value of ethernet  address in reply packet is  00:06:25:da:af:73
 
-c.
+The value of ethernet  address in reply packet is   00:d0:59;a9:ed:68
+
+c. The hex value of the two byte frame field is 0x0800. It corresponds to IPV4 layer.
+
+3.
+a.
+
