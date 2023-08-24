@@ -74,8 +74,12 @@ a.
 It begins at 20-21 st field
 
 b
+The value of the OPCODE field within the arp payload in response packet is 2.
 
+c.
+We can confirm that this packet contains the answer since it contains both the sender and reveiver’s MAC address along with their IP address.
 
+![image](https://github.com/ananthan05/networking-fundamentals/assets/140697378/db440205-def0-4fda-8576-512b741a1dca)
 
 
 
