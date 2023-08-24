@@ -81,6 +81,15 @@ We can confirm that this packet contains the answer since it contains both the s
 
 ![image](https://github.com/ananthan05/networking-fundamentals/assets/140697378/db440205-def0-4fda-8576-512b741a1dca)
 
+d.
+The hex value of the source address is 00 06 25 da af 73 and destination address is 00 d0 59 a9 3d 68.
+
+![image](https://github.com/ananthan05/networking-fundamentals/assets/140697378/d0a90d05-8f84-4ca7-9698-7b7c0191e1dc)
+
+e.
+
+
+
 
 
 
