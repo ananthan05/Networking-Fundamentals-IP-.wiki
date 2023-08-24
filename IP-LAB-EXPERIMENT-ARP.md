@@ -48,6 +48,30 @@ b.
 
 The hex value of the two byte field is 0x0806
 
+c.
+
+![image](https://github.com/ananthan05/networking-fundamentals/assets/140697378/b6ba29b0-9984-45f3-a3bd-30200483d2cc)
+
+On clicking the OPCODE field we get to see the hex values 20-21. On clicking the hex values we see that the OPCODE field begins at 20 th field.
+
+d.
+0x001
+
+e. Yes it contains the sender IP address .
+
+![image](https://github.com/ananthan05/networking-fundamentals/assets/140697378/3c311ad0-ad0a-45ab-8812-323f5b670326)
+
+f.
+
+![image](https://github.com/ananthan05/networking-fundamentals/assets/140697378/75c7f971-06ad-4446-b88e-45fb5a6d9648)
+
+
+4.
+
+a
+
+
+
 
 
 
