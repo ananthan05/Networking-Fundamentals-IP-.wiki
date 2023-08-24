@@ -33,5 +33,21 @@ The value of ethernet  address in reply packet is   00:d0:59;a9:ed:68
 c. The hex value of the two byte frame field is 0x0800. It corresponds to IPV4 layer.
 
 3.
+
 a.
+
+![image](https://github.com/ananthan05/networking-fundamentals/assets/140697378/842d59d1-5888-4a24-a189-7c7bfd5c431b)
+
+The address of
+Source -> 00:d0:59:a9:3d:6d
+Destination -> ff:ff:ff:ff:ff:ff
+
+b.
+
+![image](https://github.com/ananthan05/networking-fundamentals/assets/140697378/55bb5266-f913-45d1-bff7-9adc59dfd3e7)
+
+The hex value of the two byte field is 0x0806
+
+
+
 
