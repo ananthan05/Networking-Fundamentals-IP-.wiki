@@ -86,10 +86,7 @@ The hex value of the source address is 00 06 25 da af 73 and destination address
 
 ![image](https://github.com/ananthan05/networking-fundamentals/assets/140697378/d0a90d05-8f84-4ca7-9698-7b7c0191e1dc)
 
-e.
-
-
-
+e. There is no arp reply for the request because arp request packet is a broadcast message and the arp response is unicast and only the targeted machine will receive it.
 
 
 
