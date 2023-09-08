@@ -15,3 +15,20 @@ Rip config for router 2
 
 ![image](https://github.com/ananthan05/networking-fundamentals/assets/140697378/560a81e0-08b9-4c9e-b5ca-ab549243ddb2)
 
+2.Use ACL to Block the traffic from one whole network (A) to an individual host (B1) in the other network(B). Except for the individual host(B1), other hosts (B2) from that network(B) should receive the traffic from the same source network(A).
+
+![image](https://github.com/ananthan05/networking-fundamentals/assets/140697378/49e239cc-7219-4341-a25f-98db1c434635)
+
+*From  A1 in network (AB1)   to B1 in nerwork (AB2)
+
+![image](https://github.com/ananthan05/networking-fundamentals/assets/140697378/6fa14673-d1f4-46a6-9180-d89613feb42f)
+
+message is not  transferring to B1 form AB1 network .
+
+
+*From  A2 in network (AB1)   to B1 in nerwork (AB2)
+
+![image](https://github.com/ananthan05/networking-fundamentals/assets/140697378/40795d72-e7e2-4353-8cc7-652dadb0bf71)
+  
+message is  transferring to B2 form AB1 network and message is not  transferring to B1 form AB1 network .
+
