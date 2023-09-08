@@ -32,3 +32,21 @@ message is not  transferring to B1 form AB1 network .
   
 message is  transferring to B2 form AB1 network and message is not  transferring to B1 form AB1 network .
 
+3.Configure telnet connection on any one of the routers. After this configuration, all systems should be able to take telnet of that router. 
+
+Configure telnet connection in AB3 router (192.168.3.1)
+
+![image](https://github.com/ananthan05/networking-fundamentals/assets/140697378/af7b2230-4163-49a9-806b-5f0ba9553b37)
+
+accessing  ACL via C1(192.168.3.2) in AB3 network (192.168.3.1).
+
+![image](https://github.com/ananthan05/networking-fundamentals/assets/140697378/a8d0b22e-518c-4cc8-8da4-f8f3834e3775)
+
+accessing  ACL via (192.168.1.3) in AB1 network (192.168.1.1).
+
+![image](https://github.com/ananthan05/networking-fundamentals/assets/140697378/5c95785b-bbba-4a46-8b96-945791d6851f)
+
+
+
+
+
