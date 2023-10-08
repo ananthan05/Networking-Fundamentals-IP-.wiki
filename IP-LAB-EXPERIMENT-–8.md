@@ -26,6 +26,8 @@ f.DHT status f.Identify other peers involved in the communication
 
 g.Try to identify the name of the file downloaded.
 
+![image](https://github.com/ananthan05/networking-fundamentals/assets/140697378/605ea5bc-d060-4ef6-a775-6f8585e922db)
+
 
 5.Try to export the 20% of data you have captured as traffic in Wireshark while downloading filesin Torrent.
 
