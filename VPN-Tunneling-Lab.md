@@ -28,4 +28,9 @@ VPN Server
 
 ![image](https://github.com/ananthan05/networking-fundamentals/assets/140697378/efaf0eeb-6c68-40c8-9929-9bec664f7b94)
 
+* Host U should not be able to communicate with Host V
+
+![image](https://github.com/ananthan05/networking-fundamentals/assets/140697378/3ebea093-2551-483f-b507-baf5e897fea5)
+
+
 
