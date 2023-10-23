@@ -22,7 +22,7 @@ Host V
 
 VPN Server
 
-![image](https://github.com/ananthan05/networking-fundamentals/assets/140697378/ced300e3-c434-4952-a58d-7808e6334174)
+![image](https://github.com/ananthan05/networking-fundamentals/assets/140697378/811145e2-ef3e-4ce9-869e-9704579a5e96)
 
 ![image](https://github.com/ananthan05/networking-fundamentals/assets/140697378/a144ee93-9cf0-4202-948a-3d19f8d90f68)
 
