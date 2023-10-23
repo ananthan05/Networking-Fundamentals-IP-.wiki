@@ -1,4 +1,4 @@
-#Lab environment >  This lab has been tested on pre-built Ubuntu 16.04 VM 
+# Lab environment >  This lab has been tested on pre-built Ubuntu 16.04 VM 
 
 > 2 Task 1: Network Setup
 We need at least three VMs:
@@ -31,6 +31,20 @@ VPN Server
 * Host U should not be able to communicate with Host V
 
 ![image](https://github.com/ananthan05/networking-fundamentals/assets/140697378/3ebea093-2551-483f-b507-baf5e897fea5)
+
+> Task 2: Create and Configure TUN Interface
+
+3.1 Task 2.a: Name of the Interface
+
+![image](https://github.com/ananthan05/networking-fundamentals/assets/140697378/36cc408d-2ab0-49df-b352-fa0996e02805)
+
+![image](https://github.com/ananthan05/networking-fundamentals/assets/140697378/255785d5-3a8f-431e-8c94-fe8f3b74a73d)
+
+After changing tun as the prefix of the interface as my name
+
+![image](https://github.com/ananthan05/networking-fundamentals/assets/140697378/96c63744-6f1a-4fcd-90e7-d31648db0f4c)
+
+![image](https://github.com/ananthan05/networking-fundamentals/assets/140697378/ea9abe26-9c8f-4e37-99c6-1c71243b0759)
 
 
 
