@@ -54,6 +54,20 @@ After running the two commands,run the "ip address" command again  we can notice
 
 ![image](https://github.com/ananthan05/networking-fundamentals/assets/140697378/cb35fc74-9768-4545-8692-fff77c389ae7)
 
+Task 2.c: Read from the TUN Interface
+
+![image](https://github.com/ananthan05/networking-fundamentals/assets/140697378/9edf97b9-45ba-45d6-8a16-82b744f2257e)
+
+Task 2.d: Write to the TUN Interface
+
+Yes,this packet is an ICMP echo request packet
+
+![image](https://github.com/ananthan05/networking-fundamentals/assets/140697378/4b40c5e8-3b7a-4993-92a9-22b940fc5b0e)
+
+
+
+
+
 
 
 
