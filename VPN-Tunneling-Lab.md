@@ -46,5 +46,16 @@ After changing tun as the prefix of the interface as my name
 
 ![image](https://github.com/ananthan05/networking-fundamentals/assets/140697378/ea9abe26-9c8f-4e37-99c6-1c71243b0759)
 
+3.2 Task 2.b: Set up the TUN Interface
+
+![image](https://github.com/ananthan05/networking-fundamentals/assets/140697378/29deb70e-87c3-44f0-b5ba-d27b3118f494)
+
+After running the two commands,run the "ip address" command again  we can notice that ip address are assigned 
+
+![image](https://github.com/ananthan05/networking-fundamentals/assets/140697378/cb35fc74-9768-4545-8692-fff77c389ae7)
+
+
+
+
 
 
