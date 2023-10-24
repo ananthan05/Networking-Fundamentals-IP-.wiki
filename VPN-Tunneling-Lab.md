@@ -64,6 +64,13 @@ Yes,this packet is an ICMP echo request packet
 
 ![image](https://github.com/ananthan05/networking-fundamentals/assets/140697378/4b40c5e8-3b7a-4993-92a9-22b940fc5b0e)
 
+Task 3: Send the IP Packet to VPN Server Through a Tunnel
+
+After modifing the code
+
+![image](https://github.com/ananthan05/networking-fundamentals/assets/140697378/2db6437a-7877-46f5-9779-606b8dd3da3c)
+
+![image](https://github.com/ananthan05/networking-fundamentals/assets/140697378/6ac25ca5-0874-42cb-a0c1-79fc49fea96d)
 
 
 
