@@ -72,8 +72,57 @@ After modifing the code
 
 ![image](https://github.com/ananthan05/networking-fundamentals/assets/140697378/6ac25ca5-0874-42cb-a0c1-79fc49fea96d)
 
+Task 4: Set Up the VPN Server
+
+code after
+
+* Create a TUN interface and configure it.
+
+* Get the data from the socket interface; treat the received data as an IP packet.
+
+*  Write the packet to the TUN interface.
+```
+import fcntl
+import struct
+import os
+from scapy.all import *
+
+TUNSETIFF = 0x400454ca
+IFF_TUN = 0x0001
+IFF_TAP = 0x0002
+IFF_NO_PI = 0x1000
+TUN_IP = "192.168.53.98"
+
+# Create the tun interface
+tun = os.open("/dev/net/tun", os.O_RDWR)
+ifr = struct.pack('16sH', b'lin%d', IFF_TUN | IFF_NO_PI)
+ifname_bytes = fcntl.ioctl(tun, TUNSETIFF, ifr)
+
+# Get the interface name
+ifname = ifname_bytes.decode('UTF-8')[:16].strip("\x00")
+print("Interface Name: {}".format(ifname))
+
+# Set up the tun interface
+os.system("ip addr add {}/24 dev {}".format(TUN_IP, ifname))
+os.system("ip link set dev {} up".format(ifname))
+IP_A = "10.0.2.6"
+PORT = 9090
+sock = socket.socket(socket.AF_INET, socket.SOCK_DGRAM)
+sock.bind((IP_A, PORT))
+while True:
+    data, (ip, port) = sock.recvfrom(2048)
+    print("{}:{} --> {}:{}".format(ip, port, IP_A, PORT))
+    pkt = IP(data)
+    os.write(tun, bytes(pkt))
+ ```
 
 
+
+The packet trace on Host V is as seen below
+
+![image](https://github.com/ananthan05/networking-fundamentals/assets/140697378/d6e0420a-1119-46c2-afd2-5b26810dc930)
+
+As seen, Host V receives the echo request packets from the Host U / VPN Client, meaning that the task was performed successfully
 
 
 
