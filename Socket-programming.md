@@ -292,3 +292,149 @@ client_socket.close()
 
 ![image](https://github.com/ananthan05/networking-fundamentals/assets/140697378/6e37fd38-dfc0-434d-9ca1-b9851593a27d)
 
+# Task 4: To implement the concept that show in the figure given below using socket programming and creating a chat room for client1 and client2 where server is the key distributer
+
+![image](https://github.com/ananthan05/networking-fundamentals/assets/140697378/a9e3af99-2dfb-43cb-9b38-4ab2b1bf79f4)
+
+```
+admin.py
+
+import socket
+import threading
+import rsa
+
+# Generating the public key and the private key
+public_key, private_key = rsa.newkeys(1024)
+# Save the public key in a file
+with open("public.pem", "wb") as f:
+    f.write(public_key.save_pkcs1("PEM"))
+# Save the private key in a file
+with open("private.pem", "wb") as f:
+    f.write(private_key.save_pkcs1("PEM"))
+
+# Define the server host and port
+HOST = '0.0.0.0'  # Listen on all available network interfaces
+PORT = 12345
+
+# Create a socket
+server_socket = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
+
+# Bind the socket to the host and port
+server_socket.bind((HOST, PORT))
+
+# Listen for incoming connections
+server_socket.listen(2)  # Allow up to 2 clients to connect
+
+# List to hold client connections
+client_connections = []
+
+def handle_client(client_socket):
+    while True:
+        try:
+            # Receive a message from the client
+            message = client_socket.recv(1024)
+            if not message:
+                break
+
+            # Load the server's private key for decryption
+            with open("private.pem", "rb") as f:
+                private_key = rsa.PrivateKey.load_pkcs1(f.read())
+            # Decrypt the received message
+            plain_text = rsa.decrypt(message, private_key)
+            # Decode the decrypted message from bytes to a string
+            plain_text = plain_text.decode('utf-8')
+
+            if plain_text == 'exit':
+                break
+
+            # Broadcast the message to all connected clients
+            for connection in client_connections:
+                if connection != client_socket:
+                    # Load the recipient's public key for encryption
+                    with open("public.pem", "rb") as f:
+                        public_key = rsa.PublicKey.load_pkcs1(f.read())
+                    # Encrypt the message for the recipient
+                    plain_text = rsa.encrypt(plain_text.encode(), public_key)
+                    # Send the encrypted message to the recipient
+                    connection.send(plain_text)
+        except ConnectionResetError:
+            break
+
+    # Remove the disconnected client from the list
+    client_connections.remove(client_socket)
+    client_socket.close()
+
+while True:
+    print("Server is listening for incoming connections...")
+    # Accept a connection from a client
+    client_socket, client_address = server_socket.accept()
+    print(f"Accepted connection from {client_address}")
+    client_connections.append(client_socket)
+
+    # Create a new thread to handle the client
+    client_thread = threading.Thread(target=handle_client, args=(client_socket,))
+    client_thread.start()
+```
+Same code for both the cilents
+
+```
+cilent.py
+
+import socket
+import threading
+import rsa
+
+# Define the server host and port
+HOST = '10.0.2.15'  #server's IP address
+PORT = 12345
+
+# Function to receive and display messages from the server
+def receive_messages(client_socket):
+    while True:
+        try:
+            # Receive a message from the server
+            message = client_socket.recv(1024)
+            with open("private.pem", "rb") as f:
+                private_key = rsa.PrivateKey.load_pkcs1(f.read())
+            # Decrypt the received message using the client's private key
+            plain_text = rsa.decrypt(message, private_key)
+            if plain_text == 'exit':
+                break
+            print("\n")
+            print(f"Received: {plain_text.decode()}")
+        except ConnectionResetError:
+            print("Disconnected from the server.")
+            break
+
+# Create a socket for the client
+client_socket = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
+
+# Connect to the server using the defined host and port
+client_socket.connect((HOST, PORT))
+
+# Start a thread to receive and display messages from the server
+receive_thread = threading.Thread(target=receive_messages, args=(client_socket,))
+receive_thread.start()
+
+# Send messages to the server
+while True:
+    with open("public.pem", "rb") as f:
+        public_key = rsa.PublicKey.load_pkcs1(f.read())
+    # Read a message from the user
+    message = input("Enter the message to send: ")
+    if message == 'exit':
+        break
+    else:
+        # Encrypt the message using the server's public key and send it
+        message = rsa.encrypt(message.encode(), public_key)
+        client_socket.send(message)
+```
+ 
+
+![image](https://github.com/ananthan05/networking-fundamentals/assets/140697378/0a70333b-4bd6-49bb-b3da-25c9efb4c804)
+
+![image](https://github.com/ananthan05/networking-fundamentals/assets/140697378/f0ae55f2-34b7-4c27-a13f-61e300b1dd89)
+
+
+
+
