@@ -195,6 +195,15 @@ The packet capture is observed as shown in below screenshot.
 
 ![image](https://github.com/ananthan05/Networking-Fundamentals-IP-/assets/140697378/ed1da277-af36-47e8-9069-e5f94610942c)
 
+Task 5: Handling Traffic in Both Directions
+
+* On the Host V, the default gateway needs to be set using the below command.
+
+![image](https://github.com/ananthan05/Networking-Fundamentals-IP-/assets/140697378/c757bdf4-f23c-4284-a3fc-509fa23b5499)
+
+
+
+
 
 
 
