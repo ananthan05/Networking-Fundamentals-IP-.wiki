@@ -79,58 +79,6 @@ After modifing the code
 
 Task 4: Set Up the VPN Server
 
-code after
-
-* Create a TUN interface and configure it.
-
-* Get the data from the socket interface; treat the received data as an IP packet.
-
-*  Write the packet to the TUN interface.
-```
-import fcntl
-import struct
-import os
-from scapy.all import *
-
-TUNSETIFF = 0x400454ca
-IFF_TUN = 0x0001
-IFF_TAP = 0x0002
-IFF_NO_PI = 0x1000
-TUN_IP = "192.168.53.98"
-
-# Create the tun interface
-tun = os.open("/dev/net/tun", os.O_RDWR)
-ifr = struct.pack('16sH', b'lin%d', IFF_TUN | IFF_NO_PI)
-ifname_bytes = fcntl.ioctl(tun, TUNSETIFF, ifr)
-
-# Get the interface name
-ifname = ifname_bytes.decode('UTF-8')[:16].strip("\x00")
-print("Interface Name: {}".format(ifname))
-
-# Set up the tun interface
-os.system("ip addr add {}/24 dev {}".format(TUN_IP, ifname))
-os.system("ip link set dev {} up".format(ifname))
-IP_A = "10.0.2.6"
-PORT = 9090
-sock = socket.socket(socket.AF_INET, socket.SOCK_DGRAM)
-sock.bind((IP_A, PORT))
-while True:
-    data, (ip, port) = sock.recvfrom(2048)
-    print("{}:{} --> {}:{}".format(ip, port, IP_A, PORT))
-    pkt = IP(data)
-    os.write(tun, bytes(pkt))
- ```
-
-
-
-The packet trace on Host V is as seen below
-
-![image](https://github.com/ananthan05/networking-fundamentals/assets/140697378/d6e0420a-1119-46c2-afd2-5b26810dc930)
-
-As seen, Host V receives the echo request packets from the Host U / VPN Client, meaning that the task was performed successfully
-
-5 Task 4: Set Up the VPN Server
-
 * Please modify tun_server.py, so it can do the following:
 
 * Create a TUN interface and configure it.
@@ -225,6 +173,28 @@ while True:
   os.write(tun, bytes(pkt))
 ```
 Before running the modified tun server.py, we need to enable the IP forwarding. Unless specifically configured, a computer will only act as a host, not as a gateway. VPN Server needs to forward packets between the private network and the tunnel, so it needs to function as a gateway. We need to enable the IP forwarding for a computer to behave like a gateway. IP forwarding can be enabled using the following command:
+
+![image](https://github.com/ananthan05/Networking-Fundamentals-IP-/assets/140697378/5d3b8cf4-d8d7-4708-bddd-e1f99ebe0cc9)
+
+Testing: If everything is set up properly, we can ping Host V from Host U. The ICMP echo request packets should eventually arrive at Host V through the tunnel. Please show your proof. It should be noted that although Host V will respond to the ICMP packets, the reply will not get back to Host U, because we have not set up everything yet. Therefore, for this task, it is sufficient to show (using Wireshark) that the ICMP packets have arrived at Host V.
+On the VPN Server, the code is run with sudo ./tun_server.py
+
+On the Host U,
+
+in one Terminal, sudo ./tun_client.py is run
+
+in another Terminal, sudo ip route add 192.168.60.0/24 dev uk0 via 192.168.53.99 is run
+
+On the Host V,
+
+Wireshark packet capture is started
+
+in a Terminal, ping 192.168.60.101 command is run
+
+The packet capture is observed as shown in below screenshot.
+
+![image](https://github.com/ananthan05/Networking-Fundamentals-IP-/assets/140697378/ed1da277-af36-47e8-9069-e5f94610942c)
+
 
 
 
