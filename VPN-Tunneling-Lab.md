@@ -201,6 +201,133 @@ Task 5: Handling Traffic in Both Directions
 
 ![image](https://github.com/ananthan05/Networking-Fundamentals-IP-/assets/140697378/c757bdf4-f23c-4284-a3fc-509fa23b5499)
 
+```
+server.py
+
+#!/usr/bin/python3
+import fcntl
+import struct
+import os
+import socket
+import subprocess
+import select
+from scapy.all import *
+
+# Enable IP forwarding
+subprocess.run(["sudo", "sysctl", "net.ipv4.ip_forward=1"])
+
+TUNSETIFF = 0x400454ca
+IFF_TUN = 0x0001
+IFF_NO_PI = 0x1000
+TUN_IP = "192.168.53.98"  # IP address of the TUN interface on the server
+SERVER_IP = "10.0.2.4"  # VPN Server's IP on NAT Network
+PORT = 9090
+
+# Create the TUN interface
+tun = os.open("/dev/net/tun", os.O_RDWR)
+ifr = struct.pack('16sH', b'lin%d', IFF_TUN | IFF_NO_PI)
+ifname_bytes = fcntl.ioctl(tun, TUNSETIFF, ifr)
+
+# Get the interface name
+ifname = ifname_bytes.decode('UTF-8')[:16].strip("\x00")
+print("Interface Name: {}".format(ifname))
+
+# Set up the TUN interface with an IP address
+os.system("ip addr add {}/24 dev {}".format(TUN_IP, ifname))
+
+# Enable the TUN interface
+os.system("ip link set dev {} up".format(ifname))
+
+# Create a UDP socket to receive data from the VPN Client
+sock = socket.socket(socket.AF_INET, socket.SOCK_DGRAM)
+sock.bind((SERVER_IP, PORT))
+
+ip = "10.0.2.15"  # NAT Network IP for VPN Client
+
+while True:
+    # This will block until at least one interface is ready
+    ready, _, _ = select.select([sock, tun], [], [])
+    for fd in ready:
+        if fd is sock:
+            data, (ip, port) = sock.recvfrom(2048)
+            pkt = IP(data)
+            print("From socket <==: {} --> {}".format(pkt.src, pkt.dst))
+            os.write(tun, data)
+        if fd is tun:
+            packet = os.read(tun, 2048)
+            pkt = IP(packet)
+            print("From tun ==>: {} --> {}".format(pkt.src, pkt.dst))
+            sock.sendto(packet, (ip, port))
+```
+```
+client code
+
+
+#!/usr/bin/python3
+import fcntl
+import struct
+import os
+import time
+import socket
+import select
+from scapy.all import *
+
+TUNSETIFF = 0x400454ca
+IFF_TUN = 0x0001
+IFF_TAP = 0x0002
+IFF_NO_PI = 0x1000
+
+# Create the tun interface
+tun = os.open("/dev/net/tun", os.O_RDWR)
+ifr = struct.pack('16sH', b'suz%d', IFF_TUN | IFF_NO_PI)
+ifname_bytes = fcntl.ioctl(tun, TUNSETIFF, ifr)
+
+# Get the interface name
+ifname = ifname_bytes.decode('UTF-8')[:16].strip("\x00")
+print("Interface Name: {}".format(ifname))
+
+# Configure the network interface
+os.system("ip addr add 192.168.53.99/24 dev {}".format(ifname))
+os.system("ip link set dev {} up".format(ifname))
+
+# Add a route for the 192.168.60.0/24 network through the tun interface
+os.system("ip route add 192.168.60.0/24 dev {}".format(ifname))
+
+# Function to check if a packet is an ICMP echo request
+def check_icmp_req(bytes_in):
+    pkt_in = IP(bytes_in)
+    if ICMP in pkt_in and pkt_in[ICMP].type == 8:
+        return True
+    return False
+
+# Define the server's IP address and port
+SERVER_IP = "10.0.2.4"  # Replace with the actual server IP address
+SERVER_PORT = 9090  # Replace with the actual server port number
+
+# Create a UDP socket
+sock = socket.socket(socket.AF_INET, socket.SOCK_DGRAM)
+
+while True:
+    try:
+        # This will block until at least one interface is ready
+        ready, _, _ = select.select([sock, tun], [], [])
+        for fd in ready:
+            if fd is sock:
+                data, (ip, port) = sock.recvfrom(2048)
+                pkt = IP(data)
+                print("From socket <==: {} --> {}".format(pkt.src, pkt.dst))
+                os.write(tun, bytes(pkt))
+            if fd is tun:
+                packet = os.read(tun, 2048)
+                pkt = IP(packet)
+                print("From tun ==>: {} --> {}".format(pkt.src, pkt.dst))
+                sock.sendto(packet, (SERVER_IP, SERVER_PORT))
+    
+    except Exception as e:
+        print(f"Error processing packet: {e}")
+
+    time.sleep(1)  # Adjust the sleep time as needed
+```
 
 
 
