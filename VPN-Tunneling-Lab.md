@@ -225,7 +225,7 @@ PORT = 9090
 
 # Create the TUN interface
 tun = os.open("/dev/net/tun", os.O_RDWR)
-ifr = struct.pack('16sH', b'lin%d', IFF_TUN | IFF_NO_PI)
+ifr = struct.pack('16sH', b'Ananthan%d', IFF_TUN | IFF_NO_PI)
 ifname_bytes = fcntl.ioctl(tun, TUNSETIFF, ifr)
 
 # Get the interface name
@@ -329,6 +329,25 @@ while True:
     time.sleep(1)  # Adjust the sleep time as needed
 ```
 
+Testing: Once this is done, we should be able to communicate with Machine V from Machine U, and the VPN tunnel (un-encrypted) is now complete. Please show your wireshark proof using about ping and telnet commands. In your proof, you need to point out how your packets flow
+
+![image](https://github.com/ananthan05/Networking-Fundamentals-IP-/assets/140697378/b93bf791-c3e2-4b4d-ad87-f946ccc0d0e5)
+
+To proof that the VPN tunnel works and trace the sequence of events, a single ping can be done from Host U to Host V with ping 192.168.60.101 as seen below
+
+![image](https://github.com/ananthan05/Networking-Fundamentals-IP-/assets/140697378/74c9f9d8-9377-493d-87a9-a8d3b21b3e41)
+
+Wireshark Packet capture is started on Host V
+
+ping 192.168.60.101 command is run on Host U
+
+![image](https://github.com/ananthan05/Networking-Fundamentals-IP-/assets/140697378/138d6ce7-fdd3-4afa-9486-0682004e41cc)
+
+A similar process can be observed with telnet as well. Host U can telnet to Host V using telnet 192.168.60.101 as shown below.
+
+![image](https://github.com/ananthan05/Networking-Fundamentals-IP-/assets/140697378/c0fee069-3a0e-426e-b51c-1b7dc0d77cf4)
+
+As ping and telnet from Host U to Host V can be performed successfully, it can be seen that the VPN tunnel is complete and enables Host U to communicate with Host V and vice versa.
 
 
 
