@@ -19,4 +19,25 @@ a. Analyse the Wi-Fi header parameters for each of the traffic files captured.
 
 ![image](https://github.com/ananthan05/Networking-Fundamentals-IP-/assets/140697378/0f093ab2-9582-45b1-9b0f-1b3c57cb34b2)
 
+**Authentication Request**
 
+![image](https://github.com/ananthan05/Networking-Fundamentals-IP-/assets/140697378/72d9bddf-a74f-4ad3-aabf-489728e9e6ab)
+
+**Authentication Response**
+
+![image](https://github.com/ananthan05/Networking-Fundamentals-IP-/assets/140697378/35335c85-0ebf-4170-ac67-68cc14e8636c)
+
+**Association Request**
+
+![image](https://github.com/ananthan05/Networking-Fundamentals-IP-/assets/140697378/f247325d-4424-4b68-9d9f-0b735a5231af)
+
+**Association Response**
+
+![image](https://github.com/ananthan05/Networking-Fundamentals-IP-/assets/140697378/119a7ea7-ab98-49ac-9fba-7b72b64d43d2)
+
+b. Capture the 4-way handshake of wpa2 and analyze the various keys transmitted during the process.
+The below screenshot will give the information of 4 way handshake which has EAPOL protocol.
+
+![image](https://github.com/ananthan05/Networking-Fundamentals-IP-/assets/140697378/cdde4025-0f69-4961-aa08-5e06d6895126)
+
+c. Wi-Fi with WPA2 – Personal (As an outsider)
