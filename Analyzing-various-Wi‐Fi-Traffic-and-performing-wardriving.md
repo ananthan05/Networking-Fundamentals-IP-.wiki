@@ -1,5 +1,6 @@
 # 1.Capture various Wi-Fi traffic as per the below instructions:
-a.Open Wi-Fi (No Password) -Personal
+
+## Open Wi-Fi (No Password) -Personal
 
 ![image](https://github.com/ananthan05/Networking-Fundamentals-IP-/assets/140697378/532f7337-91b6-4f36-bf3e-8c071ca99657)
 
@@ -7,7 +8,7 @@ Secuity reason was we where able to moniter all the users that connect to open s
 
 ![image](https://github.com/ananthan05/Networking-Fundamentals-IP-/assets/140697378/121048f6-4a3f-41a9-8a31-93a2185931ae)
 
-b. Wi-Fi with WPA2 – Personal (As an insider)
+## Wi-Fi with WPA2 – Personal (As an insider)
 
 a. Analyse the Wi-Fi header parameters for each of the traffic files captured.
 
@@ -40,7 +41,7 @@ The below screenshot will give the information of 4 way handshake which has EAPO
 
 ![image](https://github.com/ananthan05/Networking-Fundamentals-IP-/assets/140697378/cdde4025-0f69-4961-aa08-5e06d6895126)
 
-c. Wi-Fi with WPA2 – Personal (As an outsider)
+## Wi-Fi with WPA2 – Personal (As an outsider)
 
   b. Capture the 4-way handshake of wpa2 and analyze the various keys transmitted during the process.
   As we are an outsider we will not be able to capture the handshake process.
@@ -66,3 +67,5 @@ c. After capturing the traffic as an outsider, with the available information, t
 **Client making HTTPS request using Web Browser**
 
 ![image](https://github.com/ananthan05/Networking-Fundamentals-IP-/assets/140697378/f26e0724-107d-43ee-a4bc-ffc74dbbd130)
+
+## Wi-Fi with WPA3 – Personal
