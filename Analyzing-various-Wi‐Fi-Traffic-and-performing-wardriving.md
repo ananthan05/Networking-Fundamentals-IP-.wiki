@@ -68,4 +68,30 @@ c. After capturing the traffic as an outsider, with the available information, t
 
 ![image](https://github.com/ananthan05/Networking-Fundamentals-IP-/assets/140697378/f26e0724-107d-43ee-a4bc-ffc74dbbd130)
 
-## Wi-Fi with WPA3 – Personal
+## Wi-Fi with WPA2 – Enterprise
+
+a. Analyse the Wi-Fi header parameters for each of the traffic files captured.
+
+**Beacon Frame**
+
+![image](https://github.com/ananthan05/Networking-Fundamentals-IP-/assets/140697378/5c678b14-1116-494d-b401-ec9f136d10d8)
+
+**Probe Response**
+
+![image](https://github.com/ananthan05/Networking-Fundamentals-IP-/assets/140697378/ddaa6b3c-565c-49e8-aa20-bef3418099b3)
+
+**Acknowledgement**
+
+![image](https://github.com/ananthan05/Networking-Fundamentals-IP-/assets/140697378/f16ee7d2-1b0d-454e-81ef-76c9d147d541)
+
+**Authentication**
+
+![image](https://github.com/ananthan05/Networking-Fundamentals-IP-/assets/140697378/a9e02e1c-f070-47dc-a571-1ab9e11e9986)
+
+**Request Identity**
+
+![image](https://github.com/ananthan05/Networking-Fundamentals-IP-/assets/140697378/96a449b3-698b-42d4-a25c-bc651fa053cd)
+
+**Response Identity**
+
+![image](https://github.com/ananthan05/Networking-Fundamentals-IP-/assets/140697378/1d822ee1-ce4e-43ca-aa46-f3bdd1e4dbcd)
