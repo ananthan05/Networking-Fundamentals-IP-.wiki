@@ -52,3 +52,17 @@ c. After capturing the traffic as an outsider, with the available information, t
 ![image](https://github.com/ananthan05/Networking-Fundamentals-IP-/assets/140697378/abe95542-7a22-4c66-9731-5bb61f2dbc74)
 
 **Probe Request**
+
+![image](https://github.com/ananthan05/Networking-Fundamentals-IP-/assets/140697378/98de0f65-6670-4231-bcbe-f0a3cd6404b1)
+
+**Probe Response**
+
+![image](https://github.com/ananthan05/Networking-Fundamentals-IP-/assets/140697378/83f9f762-7f89-410c-8511-ec8d79bf270c)
+
+**Acknowledgement**
+
+![image](https://github.com/ananthan05/Networking-Fundamentals-IP-/assets/140697378/36312e83-99bd-49d3-9f82-624e809ef13b)
+
+**Client making HTTPS request using Web Browser**
+
+![image](https://github.com/ananthan05/Networking-Fundamentals-IP-/assets/140697378/f26e0724-107d-43ee-a4bc-ffc74dbbd130)
