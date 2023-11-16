@@ -119,6 +119,7 @@ The main difference between WPA2-Personal and WPA2-Enterprise is the credentials
 
 ## Perform wardriving using Wigile (Mobile application) and record your observations on various technical and sensitive details related to Wi-Fi which are available public.
 
+[WigleWifi.csv](https://github.com/ananthan05/Networking-Fundamentals-IP-/files/13380282/3.WigleWifi_20231116102324.csv)
 
 We are able to see the latitude and longitude location of the Access Point.
 
