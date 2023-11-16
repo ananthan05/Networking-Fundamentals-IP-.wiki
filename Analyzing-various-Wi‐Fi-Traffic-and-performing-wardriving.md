@@ -95,3 +95,26 @@ a. Analyse the Wi-Fi header parameters for each of the traffic files captured.
 **Response Identity**
 
 ![image](https://github.com/ananthan05/Networking-Fundamentals-IP-/assets/140697378/1d822ee1-ce4e-43ca-aa46-f3bdd1e4dbcd)
+
+**4 Way handshake**
+
+![image](https://github.com/ananthan05/Networking-Fundamentals-IP-/assets/140697378/e35ab93b-e1ef-4433-bd1d-4ba0b2190118)
+
+**Start**
+
+![image](https://github.com/ananthan05/Networking-Fundamentals-IP-/assets/140697378/baca0663-6c03-40af-b48f-7351943105dc)
+
+f. Mark your observations on the difference between wpa2 personal and wpa2 enterprise on the protocol level using the traffic captured.
+
+The main difference between WPA2-Personal and WPA2-Enterprise is the credentials that are used.
+
+**WPA2-Personal**
+
+
+
+**WPA2-Enterprise**
+
+
+
+
+
