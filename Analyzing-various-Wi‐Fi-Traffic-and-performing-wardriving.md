@@ -41,3 +41,14 @@ The below screenshot will give the information of 4 way handshake which has EAPO
 ![image](https://github.com/ananthan05/Networking-Fundamentals-IP-/assets/140697378/cdde4025-0f69-4961-aa08-5e06d6895126)
 
 c. Wi-Fi with WPA2 – Personal (As an outsider)
+
+  b. Capture the 4-way handshake of wpa2 and analyze the various keys transmitted during the process.
+  As we are an outsider we will not be able to capture the handshake process.
+
+c. After capturing the traffic as an outsider, with the available information, try to identify the Wi-Fi header details.
+
+**Beacon Frame**
+
+![image](https://github.com/ananthan05/Networking-Fundamentals-IP-/assets/140697378/abe95542-7a22-4c66-9731-5bb61f2dbc74)
+
+**Probe Request**
